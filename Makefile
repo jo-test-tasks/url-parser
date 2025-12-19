@@ -3,7 +3,7 @@
 # --- Settings ---
 IMAGE := url-parser
 APP_DIR := /app
-# $(CURDIR) — встроенная переменная make, работает и на Windows, и на Linux/macOS
+
 HOST_DIR := $(CURDIR)
 
 install:
