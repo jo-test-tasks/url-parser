@@ -10,11 +10,11 @@
 ## 🧰 Використані технології
 
 - **Python 3.10+**
-- **URLExtract** — надійне витягування URL з тексту
-- **Requests** — виконання HTTP `HEAD` запитів
-- **ThreadPoolExecutor** — паралельна перевірка URL
-- **Loguru** — структуроване логування з rotation та retention
-- **pytest** — unit-тести та orchestration-тест пайплайну
+- **URLExtract** - надійне витягування URL з тексту
+- **Requests** - виконання HTTP `HEAD` запитів
+- **ThreadPoolExecutor** - паралельна перевірка URL
+- **Loguru** - структуроване логування з rotation та retention
+- **pytest** - unit-тести та orchestration-тест пайплайну
 
 ---
 
@@ -77,17 +77,17 @@
 
 ---
 
-### Варіант 3: Makefile (найшвидший)
+### Варіант 3: Makefile
 
 Для зручного керування доступні команди:
 
-- `make install` — встановити залежності
-- `make run` — запустити програму
-- `make test` — запустити тести
-- `make test-cov` — тести з аналізом покриття
-- `make docker-build` — зібрати Docker-образ
-- `make docker-run` — запустити в Docker
-- `make docker-test` — тести всередині контейнера
+- `make install` - встановити залежності
+- `make run` - запустити програму
+- `make test` - запустити тести
+- `make test-cov` - тести з аналізом покриття
+- `make docker-build` - зібрати Docker-образ
+- `make docker-run` - запустити в Docker
+- `make docker-test` - тести всередині контейнера
 
 ---
 
